@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logic Gate Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Logic Gate Simulator</h1>
+    <p>Choose a gate and set its inputs to 0 or 1.</p>
+
+    <label for="gate">Gate</label>
+    <select id="gate">
+      <option value="AND">AND</option>
+      <option value="OR">OR</option>
+      <option value="NOT">NOT</option>
+      <option value="XOR">XOR</option>
+    </select>
+
+    <div id="inputA">
+      <label for="a">Input A</label>
+      <select id="a">
+        <option value="0">0</option>
+        <option value="1">1</option>
+      </select>
+    </div>
+
+    <div id="inputB">
+      <label for="b">Input B</label>
+      <select id="b">
+        <option value="0">0</option>
+        <option value="1">1</option>
+      </select>
+    </div>
+
+    <p>Output: <strong id="output">0</strong></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
